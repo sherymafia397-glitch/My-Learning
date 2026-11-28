@@ -1,0 +1,15 @@
+# print(5+6)
+# print(15-6)
+# print(15*6)
+# print(15/6)
+# print(15//6)
+# print(15%6)
+# print(5**3)
+a=50
+b=3
+print("the value of",a,"+","the value of",b,"is",a+b)
+print("the value of",a,"-","the value of",b,"is",a-b)
+print("the value of",a,"*","the value of",b,"is",a*b)
+print("the value of",a,"/","the value of",b,"is",a/b)
+print("the value of",a,"//","the value of",b,"is",a//b)
+print("the value of",a,"**","the value of",b,"is",a**b)
